@@ -75,3 +75,7 @@ En la linea   del for es donde se lee los resultados de la busqueda
 Cree el modelo de las obras, del teatro, de las salas y del contacto de teatro. Tambien precargue datos a la aplicacion para que se puedan hacer pedidos de  busqueda.
 Por ultimo hice test de vista y integre "travis" al proyecto 
 Sin los extras la prueba de concepto no tenia sentido
+
+## Diagrama de arquitectura
+
+![Diagrama de Arquitectura](https://github.com/javierperini/UnderTheater/blob/master/logo/ArquitecturaPruebaDeConcepto.png)
