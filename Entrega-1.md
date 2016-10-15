@@ -6,19 +6,20 @@ Entrega 1
  
 **Logueo/Registro**
 --------------
-El usuario ingresa a la aplicación por primera vez  y toca el botón de registrarse, entonces se le pide que llene un formulario con un nombre de usuario, email  y contraseña.  Si los datos ingresado son correcto, vuelve a la pagina principal registrado en la aplicación.
- Si el usuario ya tiene cuenta en la aplicación, toca el botón de logueo, ingresa su username y contraseña. Si los datos que agrego son correctos se lo direcciona a la pagina principal estando logueado
+El usuario ingresa a la aplicación por primera vez  y toca el botón de registrarse, entonces se le pide que llene un formulario con un nombre de usuario, email  y contraseña.  Si los datos ingresados son correctos, vuelve a la página principal registrado en la aplicación.
+ Si el usuario ya tiene cuenta en la aplicación, toca el botón de logueo, ingresa su username y contraseña. Si los datos que agrego son correctos se lo direcciona a la pagina principal estando logueado.
  
 **Buscar obra**
 ----------------
-El usuario ingresa a la aplicación  y  ingresa una búsqueda en el input de búsqueda y clickea el botón de buscar. Si el parámetro que uso para buscar tiene coincide con el titulo de alguna obra le devuelve uno o vario resultados posible, en caso contrario devuelve  un mensaje diciendo que no hay resultados para esa búsqueda.
-En este punto si hay resultados  de búsqueda puede clickear y entrar a los detalles de alguna de las obras que les aparece en pantalla 
+El usuario ingresa un criterio de búsqueda (texto) que debe contener el título de alguna obra. Ej: si se ingresa "Papa" traerá las obras "Papá a la fuerza", "Un papanatas en New York".
+
+En este punto si hay resultados de búsqueda puede clickear y entrar a los detalles de alguna de las obras que les aparece en pantalla 
 
 **Crear una obra**
 ----------------
 Aclaración: Solo puede crear una obra un usuario registrado 
-Un usuario logueado clickea en crear obra, entonces se pasa a la pagina de crear de obra.
- En este formulario se le pide completar con:
+En este formulario se le pide completar con:
+
 - Nombre de la obra
 - Sinopsis
 - Foto
