@@ -38,3 +38,7 @@ En caso contrario  se crea la obra y se redirecciona al pagina de detalles de la
 **Diagrama del feature mas importante**
 ----------------
 ![Crear obra](https://github.com/javierperini/UnderTheater/blob/create_publication/logo/CrearObra.png)
+
+**Diagrama de modelo**
+----------------
+![Diagrama de modelo](https://github.com/javierperini/UnderTheater/blob/create_publication/logo/UmlObjectos.png)
