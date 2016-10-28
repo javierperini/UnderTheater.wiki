@@ -16,7 +16,7 @@ El usuario a la aplicaci√≥n y tiene en la pantalla principal todas las obras pr√
 
 **Diagrama de casos de uso**
 ----------------
-![Casos de uso](https://github.com/javierperini/UnderTheater/blob/add_profile/logo/CasosDeUsoEntrega2.png.png)
+![Casos de uso](https://github.com/javierperini/UnderTheater/blob/add_profile/logo/CasosDeUsoEntrega2.png)
 
 **Diagrama de modelo**
 ----------------
