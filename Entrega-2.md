@@ -16,8 +16,8 @@ El usuario ingresa a la aplicación y tiene en la pantalla principal todas las p
 
 **Diagrama de casos de uso**
 ----------------
-![Casos de uso](https://github.com/javierperini/UnderTheater/blob/add_profile/logo/CasosDeUsoEntrega2.png)
+![Casos de uso](https://github.com/javierperini/UnderTheater/blob/master/logo/CasosDeUsohtml.png)
 
 **Diagrama de modelo**
 ----------------
-![Diagrama de modelo](https://github.com/javierperini/UnderTheater/blob/add_profile/logo/UmlObjectos.png)
+![Diagrama de modelo](https://github.com/javierperini/UnderTheater/blob/master/logo/UmlObjectos.png)
