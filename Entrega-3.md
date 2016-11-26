@@ -6,27 +6,27 @@ Entrega 3
  
 **Calificar una obra**
 --------------
-El usuario ingresa a la aplicación, se registrar,  y  entra  a los detalles de una obra.  Y puede calificarla con un comentarios una puntuación de estrellas (media estrella es el mínimo y 5 el máximo).
+El usuario ingresa a la aplicación, se registra, y  entra  a los detalles de una obra.  Puede calificarla con un comentario una puntuación de estrellas (media estrella es el mínimo y 5 el máximo).
  
 **Creación de clases de teatro**
 ----------------
 
-Aclaración: Solo puede crear una obra un usuario registrado En este formulario se le pide completar con:
+Aclaración: Solo puede crear una obra un usuario registrado. En este formulario se le pide completar con:
 
-Nombre de la clase
-Descripcion
-Foto
-Teatro y sala
-Fecha de inicio
-Fecha de fin
-Día de  la semana
-Horarios
-Duración de la clase(horas)
-Profesor
-Precio
-Y si es con entrevista previa o no
+* Nombre de la clase
+* Descripcion
+* Foto
+* Teatro y sala
+* Fecha de inicio
+* Fecha de fin
+* Día de  la semana
+* Horarios
+* Duración de la clase(horas)
+* Profesor
+* Precio
+* Y si es con entrevista previa o no
 
-Si todos los datos son incorrectos, vuelve de nuevo a la misma pagina para corregirlos. En caso contrario se crea la clase y se redirecciona a la pagina de detalles de la clase
+Si todos los datos son incorrectos, vuelve de nuevo a la misma página para corregirlos. En caso contrario se crea la clase y se redirecciona a la pagina de detalles de la clase
 
 **Actores con foto y link a perfil**
 --------------
