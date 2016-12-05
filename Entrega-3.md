@@ -38,7 +38,7 @@ El usuario ingresa a la aplicación y va a los detalles de una obra. Puede ver a
 
 **Diagrama de casos de uso**
 ----------------
-![Casos de uso](https://github.com/javierperini/UnderTheater/blob/master/logo/CasosDeUsohtmlEntrega3.png)
+![Casos de uso](https://github.com/javierperini/UnderTheater/blob/master/logo/CasosDeUsoFinal%20.png)
 
 **Diagrama de modelo**
 ----------------
