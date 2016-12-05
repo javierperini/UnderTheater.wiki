@@ -10,7 +10,7 @@ El usuario ingresa a la aplicación y registrar,  y tiene la opción de crear un
 dueño de teatro, espectador o actor. Después elegir una de las opciones llena los campos de foto, nombre, apellido y 
 redes sociales para tener el perfil completo.
 
-**Publicar obra en un red Social**
+**Publicar obra en un red social**
 --------------
 Un usuario registrado en la aplicación, va los detalles de la obra preferida y puede elegir cualquier red social disponible para publicar el contenido de la obra.
  
