@@ -3,7 +3,11 @@ Entrega 3
 
 **Casos de uso nuevos**
 ---------
- 
+
+**Buscar obra por zona**
+--------------
+El usuario ingresa a la aplicación puede elegir la opción del buscador por zona e ingresa su zona a buscar(por ejemplo: Varela) y la aplicación devuelve las obras encontradas . 
+
 **Calificar una obra**
 --------------
 El usuario ingresa a la aplicación, se registra, y  entra  a los detalles de una obra.  Puede calificarla con un comentario una puntuación de estrellas (media estrella es el mínimo y 5 el máximo).
@@ -14,7 +18,7 @@ El usuario ingresa a la aplicación, se registra, y  entra  a los detalles de un
 Aclaración: Solo puede crear una obra un usuario registrado. En este formulario se le pide completar con:
 
 * Nombre de la clase
-* Descripcion
+* Descripción
 * Foto
 * Teatro y sala
 * Fecha de inicio
